@@ -1,0 +1,439 @@
+{
+  "created_utc": "2026-12-11T11:11:40+00:00",
+  "model_id": "baseline1",
+  "model": {
+    "model_id": "baseline1",
+    "method": "YOLO detection, fine-tuned on the five target classes plus non_catalogue",
+    "weights": "models\\baseline1.pt",
+    "weights_sha256": "59d751129d91f4b309aec7998f17d1108e453e87302b4fdd9d6b986ebd91285b",
+    "preprocessing": "letterbox resize to imgsz=1024; boxes mapped back to original pixels",
+    "conf_threshold": 0.25,
+    "class_conf_overrides": {
+      "0": 0.55
+    },
+    "iou_threshold": 0.5,
+    "imgsz": 1024,
+    "score_type": "object score (class confidence), not a calibrated probability"
+  },
+  "catalog_path": "E:\\ai\\configs\\class_catalog.yaml",
+  "config_path": "E:\\ai\\configs\\stage3.yaml",
+  "catalog_version": 1,
+  "classes": [
+    {
+      "class_id": 0,
+      "class_name": "non_catalogue",
+      "role": "rejection"
+    },
+    {
+      "class_id": 1,
+      "class_name": "long_screw",
+      "role": "target"
+    },
+    {
+      "class_id": 2,
+      "class_name": "thick_screw",
+      "role": "target"
+    },
+    {
+      "class_id": 3,
+      "class_name": "thin_screw",
+      "role": "target"
+    },
+    {
+      "class_id": 4,
+      "class_name": "hex_nut",
+      "role": "target"
+    },
+    {
+      "class_id": 5,
+      "class_name": "flat_washer",
+      "role": "target"
+    }
+  ],
+  "thresholds": {
+    "conf": 0.25,
+    "nms_iou": 0.5
+  },
+  "preprocessing": {},
+  "coordinate_convention": "origin top-left; xmin<xmax; ymin<ymax; original image pixels",
+  "score_meaning": {
+    "object_score": "uncalibrated detector confidence (higher = more confident); not a probability",
+    "image_prediction_score": "null for rule-based PASS/FAIL decisions",
+    "score_type": "null"
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "python": "3.10.11",
+    "opencv": "4.11.0",
+    "torch": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti Laptop GPU"
+  },
+  "capability": {
+    "objects": true,
+    "counts": true,
+    "any_expected_counts": true,
+    "image_level": false
+  },
+  "rejection": {
+    "reserved_class_id": 0,
+    "non_catalogue_expected_count": 0,
+    "non_catalogue_forces_fail": true,
+    "length_tolerance_mm": 1.0,
+    "diameter_tolerance_mm": 0.4,
+    "scale_calibration": "checkerboard intrinsics + ArUco DICT_4X4_50 80 mm planar scale; undistort before measuring"
+  },
+  "expected_counts": {
+    "s368_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s368_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s369_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s369_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s370_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s370_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s371_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s371_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s372_v1_L1.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "s372_v2_L2.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "s373_v1_L1.png": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 1
+    },
+    "s373_v2_L2.png": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 0,
+      "5": 1
+    },
+    "s374_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "s374_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 0,
+      "4": 1,
+      "5": 0
+    },
+    "s375_v1_L1.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 1
+    },
+    "s375_v2_L2.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 1
+    },
+    "s376_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s376_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s377_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s377_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s378_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s378_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s379_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s379_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s380_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s380_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s381_v1_L1.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s381_v2_L2.png": {
+      "1": 0,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s382_v1_L1.png": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s382_v2_L2.png": {
+      "1": 0,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s383_v1_L1.png": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "s383_v2_L2.png": {
+      "1": 1,
+      "2": 0,
+      "3": 1,
+      "4": 1,
+      "5": 0
+    },
+    "s384_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s384_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s385_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s385_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s386_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s386_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s387_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s387_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s388_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s388_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s389_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s389_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s390_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s390_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s391_v1_L1.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    },
+    "s391_v2_L2.png": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 1
+    }
+  },
+  "supported_expected_counts": null,
+  "summary": {
+    "n_images": 48,
+    "status_counts": {
+      "ok": 48
+    },
+    "missing_counts_images": [],
+    "images_in_counts_not_in_dir": [],
+    "latency_ms": {
+      "median": 17.59,
+      "p95": 24.82
+    }
+  },
+  "method_note": "Detection models: label derived by the shared rule (all target counts equal expected AND non_catalogue_count == 0). Image-level models: label produced by the classifier for a fixed count vector."
+}

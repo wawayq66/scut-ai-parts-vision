@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "selector": "mechanical step",
+  "image_size": [
+    1280,
+    1024
+  ],
+  "nominal_light": "L1",
+  "profiles": [
+    {
+      "rig_setting": "H0",
+      "mechanical_step": 3,
+      "calibration": "calib/card_session_20261210/step_03_aruco_plane_reprint.json",
+      "image": "calib/card_session_20261210/step_03_aruco_reprint_capture.png",
+      "roi_xyxy_px": [
+        320,
+        335,
+        1040,
+        925
+      ],
+      "center_px_per_mm_xy": [
+        5.3185,
+        5.2756
+      ],
+      "fitted_corner_rms_mm": 0.1072,
+      "checked_corner_max_mm": 0.331
+    },
+    {
+      "rig_setting": "H1",
+      "mechanical_step": 5,
+      "calibration": "calib/stage3_bench_field/step_05_field_aruco.json",
+      "image": "calib/stage3_bench_field/step_05_field_board.png",
+      "roi_xyxy_px": [
+        320,
+        385,
+        1040,
+        900
+      ],
+      "center_px_per_mm_xy": [
+        4.9196,
+        4.8702
+      ],
+      "fitted_corner_rms_mm": 0.0848,
+      "checked_corner_max_mm": 0.2896
+    },
+    {
+      "rig_setting": "H2",
+      "mechanical_step": 7,
+      "calibration": "calib/stage3_steps/step_07_aruco_plane.json",
+      "image": "calib/stage3_steps/step_07_board.png",
+      "roi_xyxy_px": [
+        320,
+        355,
+        1015,
+        855
+      ],
+      "center_px_per_mm_xy": [
+        4.5865,
+        4.5444
+      ],
+      "fitted_corner_rms_mm": 0.1127,
+      "checked_corner_max_mm": 0.3066
+    },
+    {
+      "mechanical_step": 12,
+      "rig_setting": "H12",
+      "roi_xyxy_px": [
+        320,
+        317,
+        995,
+        800
+      ],
+      "image": "calib/step12/20261216_163503/board.png",
+      "calibration": "calib/step12/20261216_163503/plane.json"
+    }
+  ],
+  "notes": "Separate development field profile for new captures. Keep historical step-5 frames linked to their original calibration.",
+  "h2_before_focus_calibration": "calib/stage3_steps/step_07_aruco_plane_before_focus.json"
+}

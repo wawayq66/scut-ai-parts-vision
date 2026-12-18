@@ -1,0 +1,75 @@
+# 类别目录（v1，冻结后不得随测试结果修改）
+# 依据：Project-Man-中文版.md「五类零部件及期望数量」
+version: 1
+frozen: false
+frozen_date: null
+
+inspection:
+  surface: "pure white matte PVC foam board (3 mm)"
+  surface_reference: "RAL 9016 / matte"
+  camera: "MV-CA013-A0UC (color, 1280x1024, global shutter, USB3.0)"
+  lens_focal_length_mm: 6
+  working_distance_mm: 200
+  field_of_view_mm: [205, 164]
+  inspection_zone_mm: [180, 140]
+  tilt_deg: 0
+  min_px_per_mm: 6.0
+  calibration: "checkerboard intrinsics + ArUco DICT_4X4_50 80 mm planar scale; undistort before measuring"
+  length_tolerance_mm: 1.0
+  diameter_tolerance_mm: 0.4
+  nut_width_tolerance_mm: 0.5
+  washer_od_tolerance_mm: 0.6
+
+classes:
+  - class_id: 0
+    class_name: non_catalogue
+    role: rejection
+    expected_count: 0          # always zero, user cannot change
+    definition: >
+      Any mechanical part not matching one of the five target definitions,
+      including size variants that look similar. Must be localised and
+      reported, never counted as a target class.
+    measurement: none_required
+    examples: ["M4x40", "M4x16", "M5x20", "M6 nut", "M4 washer", "spring washer"]
+
+  - class_id: 1
+    class_name: long_screw
+    spec: "M4 x 25 pan-head machine screw"
+    nominal_length_mm: 25.0       # measured shank/overall length per annotation rule
+    nominal_diameter_mm: 4.0
+    distinguishing: "M4 thread, long shank; differs from thin_screw by length (25 vs 10)"
+
+  - class_id: 2
+    class_name: thick_screw
+    spec: "M5 x 10 pan-head machine screw"
+    nominal_length_mm: 10.0
+    nominal_diameter_mm: 5.0
+    distinguishing: "larger head and 5 mm thread; differs from thin_screw by diameter"
+
+  - class_id: 3
+    class_name: thin_screw
+    spec: "M4 x 10 pan-head machine screw"
+    nominal_length_mm: 10.0
+    nominal_diameter_mm: 4.0
+    distinguishing: "same head as long_screw, short shank; same length as thick_screw, thinner"
+
+  - class_id: 4
+    class_name: hex_nut
+    spec: "M4 hex nut"
+    nominal_width_across_flats_mm: 7.0
+    nominal_height_mm: 3.2
+    distinguishing: "hexagonal, no shank"
+
+  - class_id: 5
+    class_name: flat_washer
+    spec: "M5 flat washer"
+    nominal_od_mm: 10.0
+    nominal_id_mm: 5.3
+    nominal_thickness_mm: 1.0
+    distinguishing: "annulus, flat, no thread"
+
+# 得分语义
+scoring:
+  detection_score_type: "model_score"     # uncalibrated detector confidence
+  image_label_score_type: "null"          # rule-derived label has no image-level confidence
+  note: "If temperature scaling is applied in future, update score_type to 'probability' and document calibration."

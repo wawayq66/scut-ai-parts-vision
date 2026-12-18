@@ -1,0 +1,2940 @@
+[
+  {
+    "image_id": "s368_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 209 | gain 1.00x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.554,
+          "overall_length": 11.399,
+          "shank_length": 9.637
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.234
+        }
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.947,
+          "overall_length": 11.457,
+          "shank_length": 9.039
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.142
+        }
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.641,
+          "overall_length": 27.463,
+          "shank_length": 24.135
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.151
+        },
+        "merged_model_classes": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s368_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 71 | gain 3.27x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.503,
+          "overall_length": 11.526,
+          "shank_length": 9.627
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.256
+        }
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.987,
+          "overall_length": 11.448,
+          "shank_length": 9.1
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.272
+        }
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.625,
+          "overall_length": 27.516,
+          "shank_length": 24.023
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.079
+        },
+        "merged_model_classes": [
+          1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s369_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 211 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.848,
+          "overall_length": 28.18
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.44,
+          "overall_length": 13.018
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.843,
+          "overall_length": 11.833
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s369_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 69 | gain 3.36x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.823,
+          "overall_length": 28.214
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.473,
+          "overall_length": 13.069
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.841,
+          "overall_length": 11.864
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s370_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 209 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.996,
+          "overall_length": 27.143,
+          "shank_length": 23.276
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.001
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.795,
+          "overall_length": 12.252,
+          "shank_length": 8.842
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.186
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.411,
+          "overall_length": 12.353,
+          "shank_length": 8.353
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.142
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s370_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 70 | gain 3.31x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.944,
+          "overall_length": 27.14,
+          "shank_length": 23.413
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.15
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.05,
+          "overall_length": 12.326,
+          "shank_length": 8.369
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.22
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.08,
+          "overall_length": 12.316
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s371_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 215 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.813,
+          "overall_length": 27.777
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.937,
+          "overall_length": 12.654
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.636,
+          "overall_length": 11.835
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s371_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 74 | gain 3.14x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.803,
+          "overall_length": 27.801
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.326,
+          "overall_length": 12.69
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.941,
+          "overall_length": 11.819
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s372_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 214 | gain 1.00x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.457,
+          "overall_length": 12.326
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.037,
+          "overall_length": 12.079
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          3,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s372_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 75 | gain 3.09x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.325,
+          "overall_length": 12.282
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.143,
+          "overall_length": 12.043
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s373_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 217 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.933,
+          "overall_length": 27.84
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.81,
+          "overall_length": 12.175,
+          "shank_length": 8.921
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.125
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s373_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 70 | gain 3.31x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.949,
+          "overall_length": 12.161,
+          "shank_length": 8.94
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.157
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.923,
+          "overall_length": 27.802
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s374_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 216 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.87,
+          "overall_length": 27.331
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.471,
+          "overall_length": 13.138,
+          "shank_length": 8.497
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.179
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s374_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 75 | gain 3.09x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.893,
+          "overall_length": 27.331
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.504,
+          "overall_length": 13.148
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s375_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 209 | gain 1.00x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.185,
+          "overall_length": 11.773,
+          "shank_length": 9.192
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.225
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.972,
+          "overall_length": 11.935
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s375_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 69 | gain 3.36x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.187,
+          "overall_length": 11.914,
+          "shank_length": 9.21
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.19
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.916,
+          "overall_length": 11.961,
+          "shank_length": 8.792
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.158
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s376_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 208 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.56,
+          "overall_length": 11.972,
+          "shank_length": 9.346
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.271
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.92,
+          "overall_length": 11.27
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s376_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 71 | gain 3.27x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.603,
+          "overall_length": 12.006,
+          "shank_length": 9.346
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.27
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.914,
+          "overall_length": 11.368
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s377_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 208 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.858,
+          "overall_length": 27.57
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.09,
+          "overall_length": 11.814
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s377_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 73 | gain 3.18x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.908,
+          "overall_length": 27.518
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.993,
+          "overall_length": 11.843
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s378_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 211 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.861,
+          "overall_length": 27.437,
+          "shank_length": 24.034
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.039
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.507,
+          "overall_length": 12.602
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s378_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 74 | gain 3.14x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.834,
+          "overall_length": 27.425
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.236,
+          "overall_length": 12.585
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s379_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 215 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.823,
+          "overall_length": 11.447
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.881,
+          "overall_length": 27.709
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.46,
+          "overall_length": 12.495,
+          "shank_length": 9.207
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.299
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s379_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 69 | gain 3.36x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.853,
+          "overall_length": 27.764
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.51,
+          "overall_length": 12.497,
+          "shank_length": 9.142
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.379
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.78,
+          "overall_length": 11.451
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          3,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s380_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 213 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.797,
+          "overall_length": 27.471
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.747,
+          "overall_length": 12.851,
+          "shank_length": 8.739
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.415
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.961,
+          "overall_length": 12.227
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s380_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 74 | gain 3.14x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.786,
+          "overall_length": 27.507
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.342,
+          "overall_length": 12.801,
+          "shank_length": 8.651
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.417
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.99,
+          "overall_length": 12.246
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          3,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s381_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 213 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.415,
+          "overall_length": 27.888,
+          "shank_length": 24.678
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.031
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.661,
+          "overall_length": 12.187
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.822,
+          "overall_length": 11.07
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s381_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 78 | gain 2.97x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.621,
+          "overall_length": 12.186
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.425,
+          "overall_length": 27.883,
+          "shank_length": 24.654
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.077
+        }
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.809,
+          "overall_length": 11.132
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s382_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 212 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.162,
+          "overall_length": 12.651,
+          "shank_length": 8.398
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.621
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.882,
+          "overall_length": 11.308,
+          "shank_length": 9.283
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.044
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s382_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 75 | gain 3.09x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.3,
+          "overall_length": 12.683
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.879,
+          "overall_length": 11.346,
+          "shank_length": 9.328
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.156
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s383_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 213 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.845,
+          "overall_length": 27.501
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.089,
+          "overall_length": 12.254,
+          "shank_length": 8.458
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.122
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s383_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 71 | gain 3.27x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.917,
+          "overall_length": 27.503
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.14,
+          "overall_length": 12.253,
+          "shank_length": 8.428
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.061
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s384_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 208 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.939,
+          "overall_length": 27.514,
+          "shank_length": 24.559
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.25
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.367,
+          "overall_length": 11.752,
+          "shank_length": 9.118
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.172
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.478,
+          "overall_length": 12.126,
+          "shank_length": 8.544
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.231
+        }
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Overall length >= 32 mm",
+        "dimensions_mm": {
+          "head_width": 6.983,
+          "overall_length": 36.134
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s384_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 73 | gain 3.18x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 8.008,
+          "overall_length": 27.525,
+          "shank_length": 24.34
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.027
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.341,
+          "overall_length": 11.871,
+          "shank_length": 9.12
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.194
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.743,
+          "overall_length": 12.119,
+          "shank_length": 8.601
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.112
+        }
+      }
+    ]
+  },
+  {
+    "image_id": "s385_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 210 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.916,
+          "overall_length": 27.064
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.499,
+          "overall_length": 13.034
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.001,
+          "overall_length": 12.282,
+          "shank_length": 8.57
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.017
+        }
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Overall length >= 32 mm",
+        "dimensions_mm": {
+          "head_width": 6.933,
+          "overall_length": 35.636
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s385_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 79 | gain 2.94x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.931,
+          "overall_length": 27.07
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.54,
+          "overall_length": 13.05
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.041,
+          "overall_length": 12.277,
+          "shank_length": 8.507
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.09
+        }
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Overall length >= 32 mm",
+        "dimensions_mm": {
+          "head_width": 6.979,
+          "overall_length": 35.648
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s386_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 215 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.976,
+          "overall_length": 27.598
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.53,
+          "overall_length": 12.217
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.828,
+          "overall_length": 11.724
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 9.388,
+          "overall_length": 20.228
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s386_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 75 | gain 3.09x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.973,
+          "overall_length": 27.76
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.862,
+          "overall_length": 11.78
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.534,
+          "overall_length": 12.159
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 9.402,
+          "overall_length": 20.274
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s387_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 215 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.84,
+          "overall_length": 27.347
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.365,
+          "overall_length": 12.805
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 9.565,
+          "overall_length": 20.423
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.834,
+          "overall_length": 12.298
+        },
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s387_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 76 | gain 3.05x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.832,
+          "overall_length": 27.38
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.377,
+          "overall_length": 12.852
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 9.56,
+          "overall_length": 20.387
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.072,
+          "overall_length": 12.272
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": "s388_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 215 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.045,
+          "overall_length": 12.616,
+          "shank_length": 8.6
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.006
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.466,
+          "overall_length": 12.257
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.737,
+          "overall_length": 28.079
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s388_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 73 | gain 3.18x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.046,
+          "overall_length": 12.585,
+          "shank_length": 8.593
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.021
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.468,
+          "overall_length": 12.336
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.732,
+          "overall_length": 28.098
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s389_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 218 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.805,
+          "overall_length": 26.962
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.866,
+          "overall_length": 11.563
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.57,
+          "overall_length": 12.88,
+          "shank_length": 8.527
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.415
+        }
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s389_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 77 | gain 3.01x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.876,
+          "overall_length": 27.022
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.473,
+          "overall_length": 12.824
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.991,
+          "overall_length": 11.583
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s390_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 217 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.906,
+          "overall_length": 27.323,
+          "shank_length": 24.239
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.252
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.532,
+          "overall_length": 12.96
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.932,
+          "overall_length": 12.257,
+          "shank_length": 8.795
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.272
+        }
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s390_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 75 | gain 3.09x | merged 1",
+    "objects": [
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.853,
+          "overall_length": 27.315,
+          "shank_length": 23.973
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.319
+        }
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.56,
+          "overall_length": 12.998
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 7.991,
+          "overall_length": 12.323
+        },
+        "threshold_spread_mm": {},
+        "merged_model_classes": [
+          2,
+          3
+        ]
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s391_v1_L1.png",
+    "review_required": false,
+    "message": "H1 ROI P90 217 | gain 1.00x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 10.004,
+          "overall_length": 17.991
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.002,
+          "overall_length": 11.318
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "ok",
+        "review": false,
+        "note": "Lengths within the long-screw limits",
+        "dimensions_mm": {
+          "head_width": 7.854,
+          "overall_length": 27.58,
+          "shank_length": 23.739
+        },
+        "threshold_spread_mm": {
+          "shank_length": 0.7
+        }
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.41,
+          "overall_length": 12.39
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  },
+  {
+    "image_id": "s391_v2_L2.png",
+    "review_required": false,
+    "message": "H1 ROI P90 74 | gain 3.14x | merged 0",
+    "objects": [
+      {
+        "model_class_id": 4,
+        "final_class_id": 4,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 1,
+        "final_class_id": 1,
+        "status": "overall_only",
+        "review": false,
+        "note": "Shoulder unresolved; overall length available",
+        "dimensions_mm": {
+          "head_width": 7.823,
+          "overall_length": 27.626
+        },
+        "threshold_spread_mm": {
+          "shank_length": 1.072
+        }
+      },
+      {
+        "model_class_id": 0,
+        "final_class_id": 0,
+        "status": "ok",
+        "review": false,
+        "note": "Projected length of elongated non-catalogue part",
+        "dimensions_mm": {
+          "head_width": 10.372,
+          "overall_length": 17.679
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 3,
+        "final_class_id": 3,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 8.014,
+          "overall_length": 11.81
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 2,
+        "final_class_id": 2,
+        "status": "ok",
+        "review": false,
+        "note": "Total length consistent with a short screw",
+        "dimensions_mm": {
+          "head_width": 9.411,
+          "overall_length": 12.403
+        },
+        "threshold_spread_mm": {}
+      },
+      {
+        "model_class_id": 5,
+        "final_class_id": 5,
+        "status": "not_applicable",
+        "review": false,
+        "note": "",
+        "dimensions_mm": {},
+        "threshold_spread_mm": {}
+      }
+    ]
+  }
+]

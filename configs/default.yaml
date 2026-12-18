@@ -1,0 +1,34 @@
+# 运行默认配置
+paths:
+  catalog: configs/class_catalog.yaml
+  models_dir: models
+  calib_dir: calib
+
+image:
+  formats: [".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"]
+  # 仅缩放用于网络输入，输出框一律换算回原始像素坐标
+  max_long_side: 1920
+
+inference:
+  conf_threshold: 0.25        # 在验证集上选定后冻结
+  class_conf:                 # 逐类阈值（验证集选定）
+    "0": 0.55                 # non_catalogue：样本少且与目标类相似，需要更高置信度
+  iou_threshold: 0.50         # NMS
+  imgsz: 1024                 # baseline1 输入尺寸；框一律换算回原始像素
+  device: 0
+  # baseline2 的提议层参数
+  flat_field: true            # 平场校正，抵消照明梯度
+  min_area_mm2: 15.0      # 最小真实零件约 32 mm²；2 mm² 会把台面纹理当零件
+  max_area_mm2: 1500.0
+  border_margin_mm: 4.0       # 丢弃贴画面边缘的提议
+  crop_min_score: 0.0
+  # 几何验证（第 3 阶段候选改动，第 2 阶段不启用）
+  geometric_verification: false
+
+calibration:
+  # 当前台架 H1 档的实测分辨率；换高度/距离必须重新标定并更新此值
+  px_per_mm: 6.25
+  file: null
+
+output:
+  coordinate_convention: "origin top-left; xmin<xmax; ymin<ymax; original image pixels; box tightly encloses visible extent"

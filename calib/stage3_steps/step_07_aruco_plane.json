@@ -1,0 +1,151 @@
+{
+  "method": "aruco_board_planar",
+  "created_utc": "2026-12-11T07:13:14+00:00",
+  "image": "calib/stage3_steps/step_07_board.png",
+  "image_size": [
+    1280,
+    1024
+  ],
+  "board_layout": "calib\\aruco_board_h0.json",
+  "dictionary": "DICT_4X4_50",
+  "conditions": {
+    "step": 7,
+    "height_mm": null,
+    "tilt_deg": 0.0,
+    "light": "L1"
+  },
+  "homography_px_to_mm": [
+    [
+      0.21383109192786387,
+      -0.003241488978045596,
+      -49.558526571887754
+    ],
+    [
+      -0.0030548672344371318,
+      0.21262642947357735,
+      -61.86805967466963
+    ],
+    [
+      5.236808887278546e-06,
+      -4.111671545313599e-05,
+      0.9999999999999999
+    ]
+  ],
+  "fit_region_hull_px": [
+    [
+      1038.972412109375,
+      338.5724182128906
+    ],
+    [
+      1037.43798828125,
+      459.46075439453125
+    ],
+    [
+      1029.4195556640625,
+      884.6153564453125
+    ],
+    [
+      910.529052734375,
+      882.8118286132812
+    ],
+    [
+      276.3835754394531,
+      872.233154296875
+    ],
+    [
+      268.4022216796875,
+      327.3487243652344
+    ],
+    [
+      389.1282958984375,
+      328.5365295410156
+    ],
+    [
+      917.9047241210938,
+      336.6097717285156
+    ]
+  ],
+  "fitted_corner_rms_mm": 0.11268618419935905,
+  "fitted_corner_max_mm": 0.23483989513942574,
+  "fit_ids": [
+    10,
+    12,
+    15,
+    17
+  ],
+  "check_markers": [
+    {
+      "id": 11,
+      "max_corner_error_mm": 0.1458618169649977,
+      "width_error_mm": 0.17694132573582344,
+      "height_error_mm": 0.17243081787943382
+    },
+    {
+      "id": 13,
+      "max_corner_error_mm": 0.261463826101366,
+      "width_error_mm": -0.13065532170413974,
+      "height_error_mm": -0.06618382874660966
+    },
+    {
+      "id": 23,
+      "max_corner_error_mm": 0.1813785946964203,
+      "width_error_mm": 0.16957747157827363,
+      "height_error_mm": 0.06060611083359291
+    },
+    {
+      "id": 14,
+      "max_corner_error_mm": 0.09095869776886854,
+      "width_error_mm": 0.07462833642250644,
+      "height_error_mm": 0.015305309528264033
+    },
+    {
+      "id": 16,
+      "max_corner_error_mm": 0.30662388454112416,
+      "width_error_mm": 0.18051886163582154,
+      "height_error_mm": 0.1455533139854488
+    }
+  ],
+  "missing_check_ids": [],
+  "printed_spans_mm": [
+    140.0,
+    100.0
+  ],
+  "rig_setting": "H2",
+  "recommended_roi_xyxy_px": [
+    320,
+    355,
+    1015,
+    855
+  ],
+  "roi_hull_margin_min_px": 14.98,
+  "roi_approximate_size_mm": [
+    151.55,
+    110.05
+  ],
+  "center_px_per_mm_xy": [
+    4.5865,
+    4.5444
+  ],
+  "center_scale_change_after_focus_pct": [
+    -0.171,
+    -0.202
+  ],
+  "capture_settings": {
+    "exposure_us_commanded": 1900,
+    "gain_db_commanded": 0,
+    "light": "L1"
+  },
+  "focus_marker_edge": {
+    "markers": 9,
+    "edge_samples": 36,
+    "median_transition_px": 2.708,
+    "p90_transition_px": 2.845
+  },
+  "focus_before_adjustment": {
+    "markers": 9,
+    "edge_samples": 36,
+    "median_transition_px": 3.766,
+    "p90_transition_px": 3.982
+  },
+  "review_image": "calib/stage3_steps/step_07_review.png"
+}

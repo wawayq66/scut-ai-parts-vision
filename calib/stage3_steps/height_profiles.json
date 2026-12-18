@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "selector": "mechanical step",
+  "image_size": [
+    1280,
+    1024
+  ],
+  "nominal_light": "L1",
+  "profiles": [
+    {
+      "rig_setting": "H0",
+      "mechanical_step": 3,
+      "calibration": "calib/card_session_20261210/step_03_aruco_plane_reprint.json",
+      "image": "calib/card_session_20261210/step_03_aruco_reprint_capture.png",
+      "roi_xyxy_px": [
+        320,
+        335,
+        1040,
+        925
+      ],
+      "center_px_per_mm_xy": [
+        5.3185,
+        5.2756
+      ],
+      "fitted_corner_rms_mm": 0.1072,
+      "checked_corner_max_mm": 0.331
+    },
+    {
+      "rig_setting": "H1",
+      "mechanical_step": 5,
+      "calibration": "calib/stage3_steps/step_05_aruco_plane.json",
+      "image": "calib/stage3_steps/step_05_board.png",
+      "roi_xyxy_px": [
+        320,
+        350,
+        1040,
+        900
+      ],
+      "center_px_per_mm_xy": [
+        5.0115,
+        4.965
+      ],
+      "fitted_corner_rms_mm": 0.1123,
+      "checked_corner_max_mm": 0.3176
+    },
+    {
+      "rig_setting": "H2",
+      "mechanical_step": 7,
+      "calibration": "calib/stage3_steps/step_07_aruco_plane.json",
+      "image": "calib/stage3_steps/step_07_board.png",
+      "roi_xyxy_px": [
+        320,
+        355,
+        1015,
+        855
+      ],
+      "center_px_per_mm_xy": [
+        4.5865,
+        4.5444
+      ],
+      "fitted_corner_rms_mm": 0.1127,
+      "checked_corner_max_mm": 0.3066
+    }
+  ],
+  "notes": "Discrete per-step planar profiles. H2 used a small focus adjustment; keep its before-focus frame and mapping for fixed-focus comparisons. No distance interpolation.",
+  "h2_before_focus_calibration": "calib/stage3_steps/step_07_aruco_plane_before_focus.json"
+}

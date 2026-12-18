@@ -1,0 +1,92 @@
+{
+  "frozen_at_utc": "2026-12-11T10:00:25+00:00",
+  "dataset": "Independent H1 group test. Freeze model and settings before inspecting these predictions.",
+  "comparison": {
+    "baseline1": "Frozen checkpoint actually submitted for Stage 2 and its inference settings",
+    "final": "YOLO V2 checkpoint with H1 lighting gain, duplicate suppression and projected screw-length rules",
+    "inputs": "Identical captured images and expected-count file for both systems"
+  },
+  "expected_support": {
+    "independent_scenes": 24,
+    "normal_light_images": 24,
+    "weak_light_images": 24,
+    "pass_scenes": 8,
+    "count_fail_scenes": 8,
+    "non_catalogue_fail_scenes": 8
+  },
+  "capture": {
+    "step": 5,
+    "rig_setting": "H1",
+    "size": [
+      1280,
+      1024
+    ],
+    "roi_xyxy": [
+      320,
+      350,
+      1040,
+      900
+    ],
+    "exposure_us": 1900,
+    "gain_db": 0,
+    "color_temperature": "fixed",
+    "weak_roi_p90_target": 75,
+    "same_layout_across_lights": true
+  },
+  "config": {
+    "paths": {
+      "models_dir": "models"
+    },
+    "inference": {
+      "conf_threshold": 0.25,
+      "class_conf": {
+        "0": 0.55
+      },
+      "iou_threshold": 0.5,
+      "imgsz": 1024,
+      "device": 0,
+      "min_area_mm2": 15.0
+    },
+    "measurement": {
+      "weights": "models/final.pt",
+      "class_conf": {},
+      "h1": {
+        "calibration": "calib/stage3_steps/step_05_aruco_plane.json",
+        "dark_p90": 120,
+        "target_p90": 232,
+        "max_gain": 4.0,
+        "head_under_limit_mm": 28.5,
+        "overall_limit_mm": 30.0,
+        "overall_only_reject_mm": 32.0,
+        "short_overall_review_mm": 14.0,
+        "short_overall_reject_mm": 16.0,
+        "long_min_overall_mm": 24.0,
+        "duplicate_iou": 0.85
+      }
+    },
+    "output": {
+      "coordinate_convention": "origin top-left; xmin<xmax; ymin<ymax; original image pixels"
+    }
+  },
+  "sha256": {
+    "models/baseline1.pt": "59d751129d91f4b309aec7998f17d1108e453e87302b4fdd9d6b986ebd91285b",
+    "models/final.pt": "541d9d218c6e54cd48b52c49aee94fffb9fc03d3ad5a30995675fed25caff1e9",
+    "data/scene_plan_stage3_h1_holdout.csv": "525e62938f181a04fa8c92c4ddb8deb25c3c5338fc8bb0018f053f0c42f221a9",
+    "configs/stage3.yaml": "5e44283e7d62e7e848998387a64706042d63ff7427d54ae7f27816cc0c55bab8",
+    "calib/stage3_steps/height_profiles.json": "77a267b9668bf2a3cff9fa18b2006b94084b0d4e7c771961e31d5fd4a298c799",
+    "calib/stage3_steps/step_05_aruco_plane.json": "05969a01affeb802eec07a627bed01a3a18b4eb67eb31be73bd6edc7e2a79c3b",
+    "configs/class_catalog.yaml": "61041bd4d28810e06a24d9005ff1ee4b9d64ddd31106760af637c9e7b41e302c",
+    "predict.py": "4de304f4989c2e313b76b1f719d87cc5ca0ea8a13e345e11b9da6101f9c40005",
+    "eval/evaluate.py": "a68a9f67c3ff1bc2d6414375668c9ef0dba842514508d30d99df84a30af93682",
+    "src/decision.py": "2953a8e3fef494145dc1b1f3d7360d4e936d91a61106deeb0203f0ceb3c5c97f",
+    "src/evalcore/evaluator.py": "1a1979c8173d9a76bad321fd74acddd216244ec263ba41a54c8099e3fc6304d0",
+    "src/backends/yolo.py": "85267acf345e6edbed42735d8d1a141d2ddc1ddb8cae90df3b9eed9a6dccdb30",
+    "src/backends/final.py": "f3f475ff284198c10a7201a7a1fe66070711134e0f4754e78c1f6a6a1823c03f",
+    "src/h1_inspection.py": "cdae79c71c456e500534c72e82f338b0df546f275255936b141628be1540ef2d",
+    "src/part_measurement.py": "fb13cac88120618e3f6cbb6ab81ebdc9e7c7ea51f969719fbecadd5af3a41350",
+    "src/metric_calibration.py": "877f85b30b9dc5d0c07f60c3459da27c9fc8d49373c196a8b10ccf19d58e89da",
+    "requirements.txt": "a5018b056b1934bdec0e33a8800d08aa529aa3aeea063b0a596e4a810daa58b3",
+    "tools/collect_dataset.py": "fa256be7312ef4d566d3161abc2870714dc89ed8a5d6669f29d433c981ce826d",
+    "tools/start_stage3_h1_holdout.cmd": "048754fb30162ac6276c8b77478f39a9d03d669fb35050b55ffb01b13bb30842"
+  }
+}

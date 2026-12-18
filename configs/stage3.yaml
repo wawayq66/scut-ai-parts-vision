@@ -1,0 +1,31 @@
+# Same frozen baseline1 settings as the Stage 2 submission.
+paths:
+  models_dir: models
+
+inference:
+  conf_threshold: 0.25
+  class_conf:
+    "0": 0.55
+  iou_threshold: 0.50
+  imgsz: 1024
+  device: 0
+  min_area_mm2: 15.0  # Preserve the submitted baseline2 proposal threshold in the live menu.
+
+measurement:
+  weights: models/final.pt
+  class_conf: {}  # V2 development setup uses the general confidence threshold for all classes.
+  h1:
+    calibration: calib/stage3_steps/step_05_aruco_plane.json
+    dark_p90: 120
+    target_p90: 232
+    max_gain: 4.0
+    head_under_limit_mm: 28.5
+    overall_limit_mm: 30.0
+    overall_only_reject_mm: 32.0
+    short_overall_review_mm: 14.0
+    short_overall_reject_mm: 16.0
+    long_min_overall_mm: 24.0
+    duplicate_iou: 0.85
+
+output:
+  coordinate_convention: "origin top-left; xmin<xmax; ymin<ymax; original image pixels"

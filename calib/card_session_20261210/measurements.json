@@ -1,0 +1,3846 @@
+{
+  "reference_card_mm": {
+    "length": 85.6,
+    "width": 54.0,
+    "aspect_ratio": 1.585185
+  },
+  "pixel_coordinates": "Original image, top-left origin. ROI is [xmin, ymin, xmax, ymax), with right and bottom excluded.",
+  "steps": [
+    {
+      "step": 1,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_01_capture.png",
+      "card_corners_xy_px": [
+        [
+          334.51,
+          689.87
+        ],
+        [
+          785.07,
+          486.91
+        ],
+        [
+          909.97,
+          767.59
+        ],
+        [
+          465.16,
+          966.39
+        ]
+      ],
+      "card_edges_px": [
+        494.16,
+        307.22,
+        487.2,
+        305.83
+      ],
+      "edge_median_fit_residual_px": [
+        0.79,
+        0.11,
+        0.3,
+        0.12
+      ],
+      "length_px": 490.68,
+      "width_px": 306.53,
+      "length_px_per_mm": 5.7323,
+      "width_px_per_mm": 5.6764,
+      "image_aspect_ratio": 1.60079,
+      "aspect_excess_percent": 0.985,
+      "card_center_xy_px": [
+        623.68,
+        727.69
+      ],
+      "top_long_edge_angle_deg": -24.25,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            327.32,
+            689.29
+          ],
+          [
+            788.93,
+            481.85
+          ],
+          [
+            916.99,
+            769.23
+          ],
+          [
+            460.98,
+            970.56
+          ]
+        ],
+        "card_edges_px": [
+          506.08,
+          314.62,
+          498.47,
+          311.41
+        ],
+        "edge_median_fit_residual_px": [
+          0.17,
+          0.26,
+          0.13,
+          0.32
+        ],
+        "length_px": 502.27,
+        "width_px": 313.01,
+        "length_px_per_mm": 5.8677,
+        "width_px_per_mm": 5.7966,
+        "image_aspect_ratio": 1.60464,
+        "aspect_excess_percent": 1.227,
+        "card_center_xy_px": [
+          623.56,
+          727.73
+        ],
+        "top_long_edge_angle_deg": -24.2
+      },
+      "support_top_edge_xy_px": [
+        [
+          70,
+          83
+        ],
+        [
+          200,
+          85
+        ],
+        [
+          400,
+          87
+        ],
+        [
+          600,
+          91
+        ],
+        [
+          800,
+          93
+        ],
+        [
+          1000,
+          97
+        ],
+        [
+          1150,
+          101
+        ],
+        [
+          1260,
+          104
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          30,
+          160
+        ],
+        [
+          29,
+          350
+        ],
+        [
+          29,
+          600
+        ],
+        [
+          29,
+          850
+        ],
+        [
+          29,
+          980
+        ]
+      ],
+      "roi_xyxy_px": [
+        75,
+        145,
+        1200,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "preview": "step_01_verified.png",
+      "card_clearance_to_roi_px": {
+        "left": 252.3,
+        "top": 336.9,
+        "right": 283.0,
+        "bottom": 29.4
+      },
+      "card_fully_inside_roi": true
+    },
+    {
+      "step": 2,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_02_capture.png",
+      "card_corners_xy_px": [
+        [
+          462.1,
+          575.2
+        ],
+        [
+          927.93,
+          671.2
+        ],
+        [
+          861.73,
+          955.73
+        ],
+        [
+          402.93,
+          863.64
+        ]
+      ],
+      "card_edges_px": [
+        475.61,
+        292.13,
+        467.95,
+        294.46
+      ],
+      "edge_median_fit_residual_px": [
+        0.33,
+        0.15,
+        0.35,
+        0.21
+      ],
+      "length_px": 471.78,
+      "width_px": 293.29,
+      "length_px_per_mm": 5.5115,
+      "width_px_per_mm": 5.4313,
+      "image_aspect_ratio": 1.60858,
+      "aspect_excess_percent": 1.476,
+      "card_center_xy_px": [
+        663.67,
+        766.44
+      ],
+      "top_long_edge_angle_deg": 11.65,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            456.61,
+            570.43
+          ],
+          [
+            933.21,
+            671.58
+          ],
+          [
+            866.15,
+            961.01
+          ],
+          [
+            396.51,
+            863.99
+          ]
+        ],
+        "card_edges_px": [
+          487.22,
+          297.1,
+          479.57,
+          299.65
+        ],
+        "edge_median_fit_residual_px": [
+          0.14,
+          0.22,
+          0.21,
+          0.25
+        ],
+        "length_px": 483.39,
+        "width_px": 298.37,
+        "length_px_per_mm": 5.6471,
+        "width_px_per_mm": 5.5254,
+        "image_aspect_ratio": 1.62009,
+        "aspect_excess_percent": 2.202,
+        "card_center_xy_px": [
+          663.12,
+          766.75
+        ],
+        "top_long_edge_angle_deg": 11.98
+      },
+      "support_top_edge_xy_px": [
+        [
+          70,
+          93
+        ],
+        [
+          200,
+          95
+        ],
+        [
+          400,
+          97
+        ],
+        [
+          600,
+          100
+        ],
+        [
+          800,
+          102
+        ],
+        [
+          1000,
+          106
+        ],
+        [
+          1150,
+          110
+        ],
+        [
+          1260,
+          112
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          58,
+          170
+        ],
+        [
+          58,
+          350
+        ],
+        [
+          58,
+          600
+        ],
+        [
+          59,
+          850
+        ],
+        [
+          59,
+          980
+        ]
+      ],
+      "roi_xyxy_px": [
+        105,
+        155,
+        1200,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "preview": "step_02_verified.png",
+      "card_clearance_to_roi_px": {
+        "left": 291.5,
+        "top": 415.4,
+        "right": 266.8,
+        "bottom": 39.0
+      },
+      "card_fully_inside_roi": true
+    },
+    {
+      "step": 3,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_03_after_focus_capture.png",
+      "card_corners_xy_px": [
+        [
+          409.97,
+          365.39
+        ],
+        [
+          869.46,
+          366.96
+        ],
+        [
+          867.25,
+          656.22
+        ],
+        [
+          409.3,
+          652.92
+        ]
+      ],
+      "card_edges_px": [
+        459.49,
+        289.27,
+        457.97,
+        287.53
+      ],
+      "edge_median_fit_residual_px": [
+        0.71,
+        0.49,
+        0.28,
+        0.17
+      ],
+      "length_px": 458.73,
+      "width_px": 288.4,
+      "length_px_per_mm": 5.359,
+      "width_px_per_mm": 5.3407,
+      "image_aspect_ratio": 1.5906,
+      "aspect_excess_percent": 0.341,
+      "card_center_xy_px": [
+        639.0,
+        510.37
+      ],
+      "top_long_edge_angle_deg": 0.2,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            404.8,
+            361.57
+          ],
+          [
+            875.15,
+            363.59
+          ],
+          [
+            872.57,
+            657.66
+          ],
+          [
+            403.49,
+            654.6
+          ]
+        ],
+        "card_edges_px": [
+          470.35,
+          294.08,
+          469.09,
+          293.03
+        ],
+        "edge_median_fit_residual_px": [
+          0.14,
+          0.18,
+          0.02,
+          0.17
+        ],
+        "length_px": 469.72,
+        "width_px": 293.56,
+        "length_px_per_mm": 5.4874,
+        "width_px_per_mm": 5.4362,
+        "image_aspect_ratio": 1.60012,
+        "aspect_excess_percent": 0.942,
+        "card_center_xy_px": [
+          639.0,
+          509.35
+        ],
+        "top_long_edge_angle_deg": 0.25
+      },
+      "support_top_edge_xy_px": [
+        [
+          130,
+          128
+        ],
+        [
+          185,
+          128
+        ],
+        [
+          350,
+          129
+        ],
+        [
+          505,
+          129
+        ],
+        [
+          610,
+          130
+        ],
+        [
+          710,
+          131
+        ],
+        [
+          825,
+          131
+        ],
+        [
+          960,
+          132
+        ],
+        [
+          1100,
+          134
+        ],
+        [
+          1220,
+          136
+        ],
+        [
+          1250,
+          136
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          107,
+          225
+        ],
+        [
+          105,
+          350
+        ],
+        [
+          102,
+          525
+        ],
+        [
+          100,
+          675
+        ],
+        [
+          97,
+          850
+        ],
+        [
+          95,
+          980
+        ],
+        [
+          94,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [],
+      "roi_xyxy_px": [
+        155,
+        185,
+        1200,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 248.5,
+        "top": 176.6,
+        "right": 324.9,
+        "bottom": 342.3
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_03_after_focus_verified.png",
+      "configuration": "leveled_and_refocused",
+      "focus_check": {
+        "roi_fraction": 0.36,
+        "session_peak": 145.3,
+        "exposure_us": 1900,
+        "capture_score": 138.96
+      },
+      "previous_image": "step_03_capture.png",
+      "normalized_color_crosscheck_px": {
+        "length": 457.54,
+        "width": 286.6
+      }
+    },
+    {
+      "step": 4,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_04_capture.png",
+      "card_corners_xy_px": [
+        [
+          479.31,
+          564.21
+        ],
+        [
+          910.02,
+          650.03
+        ],
+        [
+          850.77,
+          913.51
+        ],
+        [
+          425.75,
+          831.39
+        ]
+      ],
+      "card_edges_px": [
+        439.18,
+        270.06,
+        432.88,
+        272.49
+      ],
+      "edge_median_fit_residual_px": [
+        0.71,
+        0.09,
+        0.43,
+        0.15
+      ],
+      "length_px": 436.03,
+      "width_px": 271.28,
+      "length_px_per_mm": 5.0938,
+      "width_px_per_mm": 5.0236,
+      "image_aspect_ratio": 1.60734,
+      "aspect_excess_percent": 1.398,
+      "card_center_xy_px": [
+        666.46,
+        739.78
+      ],
+      "top_long_edge_angle_deg": 11.27,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            474.05,
+            559.72
+          ],
+          [
+            915.07,
+            650.51
+          ],
+          [
+            854.76,
+            919.59
+          ],
+          [
+            419.67,
+            831.34
+          ]
+        ],
+        "card_edges_px": [
+          450.27,
+          275.76,
+          443.95,
+          277.01
+        ],
+        "edge_median_fit_residual_px": [
+          0.23,
+          0.2,
+          0.17,
+          0.28
+        ],
+        "length_px": 447.11,
+        "width_px": 276.38,
+        "length_px_per_mm": 5.2232,
+        "width_px_per_mm": 5.1182,
+        "image_aspect_ratio": 1.61772,
+        "aspect_excess_percent": 2.053,
+        "card_center_xy_px": [
+          665.89,
+          740.29
+        ],
+        "top_long_edge_angle_deg": 11.63
+      },
+      "support_top_edge_xy_px": [
+        [
+          135,
+          124
+        ],
+        [
+          165,
+          125
+        ],
+        [
+          319,
+          127
+        ],
+        [
+          472,
+          129
+        ],
+        [
+          550,
+          130
+        ],
+        [
+          690,
+          132
+        ],
+        [
+          779,
+          132
+        ],
+        [
+          933,
+          135
+        ],
+        [
+          1086,
+          138
+        ],
+        [
+          1175,
+          140
+        ],
+        [
+          1200,
+          141
+        ],
+        [
+          1240,
+          142
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          113,
+          225
+        ],
+        [
+          113,
+          350
+        ],
+        [
+          112,
+          525
+        ],
+        [
+          113,
+          675
+        ],
+        [
+          113,
+          850
+        ],
+        [
+          112,
+          980
+        ],
+        [
+          112,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1258,
+          225
+        ],
+        [
+          1255,
+          350
+        ],
+        [
+          1250,
+          525
+        ],
+        [
+          1245,
+          675
+        ],
+        [
+          1241,
+          850
+        ],
+        [
+          1238,
+          980
+        ],
+        [
+          1237,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        160,
+        190,
+        1175,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 259.7,
+        "top": 369.7,
+        "right": 259.9,
+        "bottom": 80.4
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_04_verified.png"
+    },
+    {
+      "step": 5,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_05_capture.png",
+      "card_corners_xy_px": [
+        [
+          485.52,
+          562.78
+        ],
+        [
+          900.41,
+          646.46
+        ],
+        [
+          843.95,
+          900.03
+        ],
+        [
+          434.0,
+          820.75
+        ]
+      ],
+      "card_edges_px": [
+        423.25,
+        259.78,
+        417.54,
+        263.07
+      ],
+      "edge_median_fit_residual_px": [
+        0.63,
+        0.18,
+        0.25,
+        0.35
+      ],
+      "length_px": 420.39,
+      "width_px": 261.42,
+      "length_px_per_mm": 4.9111,
+      "width_px_per_mm": 4.8412,
+      "image_aspect_ratio": 1.60809,
+      "aspect_excess_percent": 1.445,
+      "card_center_xy_px": [
+        665.97,
+        732.51
+      ],
+      "top_long_edge_angle_deg": 11.4,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            480.58,
+            559.89
+          ],
+          [
+            905.86,
+            644.9
+          ],
+          [
+            847.48,
+            906.18
+          ],
+          [
+            427.85,
+            820.94
+          ]
+        ],
+        "card_edges_px": [
+          433.7,
+          267.72,
+          428.2,
+          266.32
+        ],
+        "edge_median_fit_residual_px": [
+          0.38,
+          0.28,
+          0.26,
+          0.22
+        ],
+        "length_px": 430.95,
+        "width_px": 267.02,
+        "length_px_per_mm": 5.0344,
+        "width_px_per_mm": 4.9448,
+        "image_aspect_ratio": 1.61391,
+        "aspect_excess_percent": 1.812,
+        "card_center_xy_px": [
+          665.44,
+          732.98
+        ],
+        "top_long_edge_angle_deg": 11.3
+      },
+      "support_top_edge_xy_px": [
+        [
+          155,
+          140
+        ],
+        [
+          220,
+          141
+        ],
+        [
+          370,
+          143
+        ],
+        [
+          520,
+          145
+        ],
+        [
+          680,
+          148
+        ],
+        [
+          800,
+          149
+        ],
+        [
+          950,
+          151
+        ],
+        [
+          1100,
+          155
+        ],
+        [
+          1160,
+          156
+        ],
+        [
+          1210,
+          157
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          136,
+          225
+        ],
+        [
+          135,
+          350
+        ],
+        [
+          135,
+          525
+        ],
+        [
+          135,
+          675
+        ],
+        [
+          135,
+          850
+        ],
+        [
+          134,
+          980
+        ],
+        [
+          134,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1232,
+          225
+        ],
+        [
+          1229,
+          350
+        ],
+        [
+          1225,
+          525
+        ],
+        [
+          1220,
+          675
+        ],
+        [
+          1216,
+          850
+        ],
+        [
+          1213,
+          980
+        ],
+        [
+          1212,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        185,
+        205,
+        1150,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 242.9,
+        "top": 354.9,
+        "right": 244.1,
+        "bottom": 93.8
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_05_verified.png"
+    },
+    {
+      "step": 6,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_06_capture.png",
+      "card_corners_xy_px": [
+        [
+          492.13,
+          553.09
+        ],
+        [
+          892.12,
+          635.56
+        ],
+        [
+          837.45,
+          878.51
+        ],
+        [
+          442.9,
+          802.33
+        ]
+      ],
+      "card_edges_px": [
+        408.41,
+        249.04,
+        401.84,
+        254.05
+      ],
+      "edge_median_fit_residual_px": [
+        0.9,
+        0.2,
+        0.23,
+        0.35
+      ],
+      "length_px": 405.12,
+      "width_px": 251.54,
+      "length_px_per_mm": 4.7327,
+      "width_px_per_mm": 4.6582,
+      "image_aspect_ratio": 1.61055,
+      "aspect_excess_percent": 1.6,
+      "card_center_xy_px": [
+        666.15,
+        717.37
+      ],
+      "top_long_edge_angle_deg": 11.65,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            487.12,
+            549.44
+          ],
+          [
+            897.38,
+            634.56
+          ],
+          [
+            841.38,
+            884.03
+          ],
+          [
+            437.06,
+            802.52
+          ]
+        ],
+        "card_edges_px": [
+          418.99,
+          255.69,
+          412.45,
+          257.98
+        ],
+        "edge_median_fit_residual_px": [
+          0.2,
+          0.21,
+          0.18,
+          0.25
+        ],
+        "length_px": 415.72,
+        "width_px": 256.83,
+        "length_px_per_mm": 4.8566,
+        "width_px_per_mm": 4.7561,
+        "image_aspect_ratio": 1.61865,
+        "aspect_excess_percent": 2.111,
+        "card_center_xy_px": [
+          665.74,
+          717.64
+        ],
+        "top_long_edge_angle_deg": 11.72
+      },
+      "support_top_edge_xy_px": [
+        [
+          178,
+          146
+        ],
+        [
+          235,
+          147
+        ],
+        [
+          380,
+          149
+        ],
+        [
+          520,
+          151
+        ],
+        [
+          680,
+          153
+        ],
+        [
+          800,
+          154
+        ],
+        [
+          950,
+          156
+        ],
+        [
+          1075,
+          159
+        ],
+        [
+          1130,
+          160
+        ],
+        [
+          1195,
+          162
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          157,
+          225
+        ],
+        [
+          156,
+          350
+        ],
+        [
+          156,
+          525
+        ],
+        [
+          157,
+          675
+        ],
+        [
+          157,
+          850
+        ],
+        [
+          156,
+          980
+        ],
+        [
+          156,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1210,
+          225
+        ],
+        [
+          1207,
+          350
+        ],
+        [
+          1202,
+          525
+        ],
+        [
+          1198,
+          675
+        ],
+        [
+          1194,
+          850
+        ],
+        [
+          1191,
+          980
+        ],
+        [
+          1190,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        205,
+        210,
+        1130,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 232.1,
+        "top": 339.4,
+        "right": 232.6,
+        "bottom": 116.0
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_06_verified.png"
+    },
+    {
+      "step": 7,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_07_capture.png",
+      "card_corners_xy_px": [
+        [
+          496.15,
+          553.36
+        ],
+        [
+          882.52,
+          630.59
+        ],
+        [
+          830.2,
+          867.63
+        ],
+        [
+          448.9,
+          792.61
+        ]
+      ],
+      "card_edges_px": [
+        394.01,
+        242.74,
+        388.61,
+        243.87
+      ],
+      "edge_median_fit_residual_px": [
+        0.86,
+        0.2,
+        0.16,
+        0.37
+      ],
+      "length_px": 391.31,
+      "width_px": 243.31,
+      "length_px_per_mm": 4.5714,
+      "width_px_per_mm": 4.5057,
+      "image_aspect_ratio": 1.6083,
+      "aspect_excess_percent": 1.458,
+      "card_center_xy_px": [
+        664.44,
+        711.05
+      ],
+      "top_long_edge_angle_deg": 11.3,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            491.94,
+            549.12
+          ],
+          [
+            887.7,
+            631.19
+          ],
+          [
+            834.2,
+            872.78
+          ],
+          [
+            442.86,
+            793.66
+          ]
+        ],
+        "card_edges_px": [
+          404.18,
+          247.45,
+          399.26,
+          249.41
+        ],
+        "edge_median_fit_residual_px": [
+          0.2,
+          0.26,
+          0.17,
+          0.18
+        ],
+        "length_px": 401.72,
+        "width_px": 248.43,
+        "length_px_per_mm": 4.693,
+        "width_px_per_mm": 4.6005,
+        "image_aspect_ratio": 1.61703,
+        "aspect_excess_percent": 2.009,
+        "card_center_xy_px": [
+          664.18,
+          711.69
+        ],
+        "top_long_edge_angle_deg": 11.72
+      },
+      "support_top_edge_xy_px": [
+        [
+          197,
+          161
+        ],
+        [
+          245,
+          161
+        ],
+        [
+          390,
+          163
+        ],
+        [
+          525,
+          165
+        ],
+        [
+          680,
+          167
+        ],
+        [
+          800,
+          168
+        ],
+        [
+          950,
+          171
+        ],
+        [
+          1060,
+          173
+        ],
+        [
+          1120,
+          175
+        ],
+        [
+          1170,
+          176
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          178,
+          225
+        ],
+        [
+          177,
+          350
+        ],
+        [
+          177,
+          525
+        ],
+        [
+          177,
+          675
+        ],
+        [
+          177,
+          850
+        ],
+        [
+          176,
+          980
+        ],
+        [
+          176,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1189,
+          225
+        ],
+        [
+          1186,
+          350
+        ],
+        [
+          1182,
+          525
+        ],
+        [
+          1178,
+          675
+        ],
+        [
+          1174,
+          850
+        ],
+        [
+          1171,
+          980
+        ],
+        [
+          1170,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        225,
+        225,
+        1110,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 217.9,
+        "top": 324.1,
+        "right": 222.3,
+        "bottom": 127.2
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_07_verified.png"
+    },
+    {
+      "step": 8,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_08_capture.png",
+      "card_corners_xy_px": [
+        [
+          501.07,
+          549.3
+        ],
+        [
+          874.48,
+          625.3
+        ],
+        [
+          823.79,
+          852.56
+        ],
+        [
+          455.42,
+          780.9
+        ]
+      ],
+      "card_edges_px": [
+        381.06,
+        232.85,
+        375.28,
+        236.05
+      ],
+      "edge_median_fit_residual_px": [
+        0.61,
+        0.23,
+        0.28,
+        0.19
+      ],
+      "length_px": 378.17,
+      "width_px": 234.45,
+      "length_px_per_mm": 4.4179,
+      "width_px_per_mm": 4.3417,
+      "image_aspect_ratio": 1.61299,
+      "aspect_excess_percent": 1.754,
+      "card_center_xy_px": [
+        663.69,
+        702.01
+      ],
+      "top_long_edge_angle_deg": 11.5,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            496.69,
+            544.84
+          ],
+          [
+            879.4,
+            624.1
+          ],
+          [
+            827.71,
+            857.97
+          ],
+          [
+            449.2,
+            781.43
+          ]
+        ],
+        "card_edges_px": [
+          390.84,
+          239.51,
+          386.17,
+          241.3
+        ],
+        "edge_median_fit_residual_px": [
+          0.16,
+          0.23,
+          0.14,
+          0.22
+        ],
+        "length_px": 388.51,
+        "width_px": 240.41,
+        "length_px_per_mm": 4.5386,
+        "width_px_per_mm": 4.452,
+        "image_aspect_ratio": 1.61603,
+        "aspect_excess_percent": 1.946,
+        "card_center_xy_px": [
+          663.25,
+          702.08
+        ],
+        "top_long_edge_angle_deg": 11.7
+      },
+      "support_top_edge_xy_px": [
+        [
+          215,
+          169
+        ],
+        [
+          260,
+          170
+        ],
+        [
+          395,
+          172
+        ],
+        [
+          525,
+          174
+        ],
+        [
+          680,
+          176
+        ],
+        [
+          800,
+          177
+        ],
+        [
+          950,
+          179
+        ],
+        [
+          1055,
+          182
+        ],
+        [
+          1115,
+          183
+        ],
+        [
+          1150,
+          183
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          195,
+          225
+        ],
+        [
+          194,
+          350
+        ],
+        [
+          194,
+          525
+        ],
+        [
+          194,
+          675
+        ],
+        [
+          194,
+          850
+        ],
+        [
+          194,
+          980
+        ],
+        [
+          194,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1169,
+          225
+        ],
+        [
+          1166,
+          350
+        ],
+        [
+          1161,
+          525
+        ],
+        [
+          1158,
+          675
+        ],
+        [
+          1154,
+          850
+        ],
+        [
+          1151,
+          980
+        ],
+        [
+          1150,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        240,
+        230,
+        1090,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 209.2,
+        "top": 314.8,
+        "right": 210.6,
+        "bottom": 142.0
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_08_verified.png"
+    },
+    {
+      "step": 9,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_09_capture.png",
+      "card_corners_xy_px": [
+        [
+          511.44,
+          544.45
+        ],
+        [
+          871.26,
+          615.59
+        ],
+        [
+          824.73,
+          836.38
+        ],
+        [
+          467.51,
+          769.61
+        ]
+      ],
+      "card_edges_px": [
+        366.78,
+        225.64,
+        363.4,
+        229.4
+      ],
+      "edge_median_fit_residual_px": [
+        0.94,
+        0.35,
+        0.22,
+        0.15
+      ],
+      "length_px": 365.09,
+      "width_px": 227.52,
+      "length_px_per_mm": 4.2651,
+      "width_px_per_mm": 4.2133,
+      "image_aspect_ratio": 1.60466,
+      "aspect_excess_percent": 1.229,
+      "card_center_xy_px": [
+        668.74,
+        691.5
+      ],
+      "top_long_edge_angle_deg": 11.18,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            506.34,
+            540.7
+          ],
+          [
+            876.59,
+            614.81
+          ],
+          [
+            828.97,
+            841.63
+          ],
+          [
+            461.13,
+            770.22
+          ]
+        ],
+        "card_edges_px": [
+          377.59,
+          231.76,
+          374.7,
+          233.93
+        ],
+        "edge_median_fit_residual_px": [
+          0.17,
+          0.18,
+          0.24,
+          0.28
+        ],
+        "length_px": 376.15,
+        "width_px": 232.84,
+        "length_px_per_mm": 4.3943,
+        "width_px_per_mm": 4.3119,
+        "image_aspect_ratio": 1.61545,
+        "aspect_excess_percent": 1.909,
+        "card_center_xy_px": [
+          668.26,
+          691.84
+        ],
+        "top_long_edge_angle_deg": 11.32
+      },
+      "support_top_edge_xy_px": [
+        [
+          232,
+          181
+        ],
+        [
+          270,
+          182
+        ],
+        [
+          405,
+          184
+        ],
+        [
+          530,
+          185
+        ],
+        [
+          680,
+          188
+        ],
+        [
+          800,
+          188
+        ],
+        [
+          950,
+          191
+        ],
+        [
+          1050,
+          193
+        ],
+        [
+          1100,
+          193
+        ],
+        [
+          1130,
+          194
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          212,
+          225
+        ],
+        [
+          212,
+          350
+        ],
+        [
+          212,
+          525
+        ],
+        [
+          212,
+          675
+        ],
+        [
+          211,
+          850
+        ],
+        [
+          211,
+          980
+        ],
+        [
+          211,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1151,
+          225
+        ],
+        [
+          1148,
+          350
+        ],
+        [
+          1144,
+          525
+        ],
+        [
+          1140,
+          675
+        ],
+        [
+          1137,
+          850
+        ],
+        [
+          1134,
+          980
+        ],
+        [
+          1134,
+          1005
+        ]
+      ],
+      "roi_xyxy_px": [
+        260,
+        240,
+        1070,
+        1000
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 201.1,
+        "top": 300.7,
+        "right": 193.4,
+        "bottom": 158.4
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_09_verified.png"
+    },
+    {
+      "step": 10,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_10_capture.png",
+      "card_corners_xy_px": [
+        [
+          514.96,
+          540.31
+        ],
+        [
+          864.9,
+          608.46
+        ],
+        [
+          818.95,
+          824.08
+        ],
+        [
+          472.25,
+          757.63
+        ]
+      ],
+      "card_edges_px": [
+        356.52,
+        220.46,
+        353.01,
+        221.47
+      ],
+      "edge_median_fit_residual_px": [
+        0.68,
+        0.15,
+        0.29,
+        0.18
+      ],
+      "length_px": 354.76,
+      "width_px": 220.96,
+      "length_px_per_mm": 4.1444,
+      "width_px_per_mm": 4.0919,
+      "image_aspect_ratio": 1.60552,
+      "aspect_excess_percent": 1.283,
+      "card_center_xy_px": [
+        667.77,
+        682.62
+      ],
+      "top_long_edge_angle_deg": 11.02,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            510.3,
+            536.09
+          ],
+          [
+            869.53,
+            608.43
+          ],
+          [
+            822.94,
+            828.79
+          ],
+          [
+            466.45,
+            758.66
+          ]
+        ],
+        "card_edges_px": [
+          366.45,
+          225.23,
+          363.32,
+          226.84
+        ],
+        "edge_median_fit_residual_px": [
+          0.19,
+          0.2,
+          0.2,
+          0.25
+        ],
+        "length_px": 364.88,
+        "width_px": 226.04,
+        "length_px_per_mm": 4.2627,
+        "width_px_per_mm": 4.1858,
+        "image_aspect_ratio": 1.61428,
+        "aspect_excess_percent": 1.836,
+        "card_center_xy_px": [
+          667.31,
+          682.99
+        ],
+        "top_long_edge_angle_deg": 11.39
+      },
+      "support_top_edge_xy_px": [
+        [
+          252,
+          191
+        ],
+        [
+          288,
+          191
+        ],
+        [
+          405,
+          194
+        ],
+        [
+          530,
+          195
+        ],
+        [
+          680,
+          198
+        ],
+        [
+          800,
+          199
+        ],
+        [
+          950,
+          201
+        ],
+        [
+          1030,
+          203
+        ],
+        [
+          1080,
+          204
+        ],
+        [
+          1115,
+          205
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          229,
+          225
+        ],
+        [
+          228,
+          350
+        ],
+        [
+          228,
+          525
+        ],
+        [
+          228,
+          675
+        ],
+        [
+          227,
+          850
+        ],
+        [
+          226,
+          980
+        ],
+        [
+          226,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1134,
+          225
+        ],
+        [
+          1131,
+          350
+        ],
+        [
+          1127,
+          525
+        ],
+        [
+          1124,
+          675
+        ],
+        [
+          1120,
+          850
+        ],
+        [
+          1117,
+          980
+        ],
+        [
+          1117,
+          1005
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          240,
+          1004
+        ],
+        [
+          275,
+          1006
+        ],
+        [
+          310,
+          1007
+        ],
+        [
+          360,
+          1008
+        ],
+        [
+          420,
+          1010
+        ],
+        [
+          500,
+          1012
+        ],
+        [
+          590,
+          1015
+        ],
+        [
+          680,
+          1016
+        ],
+        [
+          770,
+          1017
+        ],
+        [
+          870,
+          1018
+        ],
+        [
+          970,
+          1019
+        ]
+      ],
+      "roi_xyxy_px": [
+        275,
+        250,
+        1055,
+        955
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 191.4,
+        "top": 286.1,
+        "right": 185.5,
+        "bottom": 126.2
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_10_verified.png"
+    },
+    {
+      "step": 11,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_11_capture.png",
+      "card_corners_xy_px": [
+        [
+          516.15,
+          538.68
+        ],
+        [
+          855.84,
+          606.89
+        ],
+        [
+          809.86,
+          813.85
+        ],
+        [
+          474.68,
+          750.47
+        ]
+      ],
+      "card_edges_px": [
+        346.47,
+        212.01,
+        341.12,
+        215.81
+      ],
+      "edge_median_fit_residual_px": [
+        0.88,
+        0.44,
+        0.51,
+        0.41
+      ],
+      "length_px": 343.79,
+      "width_px": 213.91,
+      "length_px_per_mm": 4.0163,
+      "width_px_per_mm": 3.9613,
+      "image_aspect_ratio": 1.60719,
+      "aspect_excess_percent": 1.388,
+      "card_center_xy_px": [
+        664.13,
+        677.47
+      ],
+      "top_long_edge_angle_deg": 11.35,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            511.69,
+            535.23
+          ],
+          [
+            860.54,
+            606.64
+          ],
+          [
+            813.76,
+            819.86
+          ],
+          [
+            468.54,
+            751.01
+          ]
+        ],
+        "card_edges_px": [
+          356.08,
+          218.29,
+          352.02,
+          220.06
+        ],
+        "edge_median_fit_residual_px": [
+          0.24,
+          0.27,
+          0.24,
+          0.28
+        ],
+        "length_px": 354.05,
+        "width_px": 219.17,
+        "length_px_per_mm": 4.1361,
+        "width_px_per_mm": 4.0588,
+        "image_aspect_ratio": 1.61539,
+        "aspect_excess_percent": 1.906,
+        "card_center_xy_px": [
+          663.63,
+          678.19
+        ],
+        "top_long_edge_angle_deg": 11.57
+      },
+      "support_top_edge_xy_px": [
+        [
+          262,
+          200
+        ],
+        [
+          300,
+          200
+        ],
+        [
+          410,
+          202
+        ],
+        [
+          535,
+          203
+        ],
+        [
+          680,
+          206
+        ],
+        [
+          800,
+          206
+        ],
+        [
+          950,
+          209
+        ],
+        [
+          1030,
+          211
+        ],
+        [
+          1080,
+          211
+        ],
+        [
+          1100,
+          212
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          242,
+          225
+        ],
+        [
+          242,
+          350
+        ],
+        [
+          241,
+          525
+        ],
+        [
+          241,
+          675
+        ],
+        [
+          241,
+          850
+        ],
+        [
+          240,
+          980
+        ],
+        [
+          240,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1117,
+          225
+        ],
+        [
+          1114,
+          350
+        ],
+        [
+          1110,
+          525
+        ],
+        [
+          1107,
+          675
+        ],
+        [
+          1104,
+          850
+        ],
+        [
+          1101,
+          980
+        ],
+        [
+          1101,
+          1005
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          260,
+          988
+        ],
+        [
+          285,
+          989
+        ],
+        [
+          320,
+          990
+        ],
+        [
+          370,
+          992
+        ],
+        [
+          430,
+          993
+        ],
+        [
+          505,
+          994
+        ],
+        [
+          580,
+          997
+        ],
+        [
+          680,
+          999
+        ],
+        [
+          770,
+          999
+        ],
+        [
+          870,
+          1000
+        ],
+        [
+          970,
+          1001
+        ]
+      ],
+      "roi_xyxy_px": [
+        290,
+        260,
+        1040,
+        940
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 178.5,
+        "top": 275.2,
+        "right": 179.5,
+        "bottom": 120.1
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_11_verified.png"
+    },
+    {
+      "step": 12,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_12_capture.png",
+      "card_corners_xy_px": [
+        [
+          515.6,
+          541.25
+        ],
+        [
+          844.67,
+          612.23
+        ],
+        [
+          797.73,
+          813.23
+        ],
+        [
+          473.9,
+          746.48
+        ]
+      ],
+      "card_edges_px": [
+        336.63,
+        206.41,
+        330.64,
+        209.42
+      ],
+      "edge_median_fit_residual_px": [
+        0.94,
+        0.23,
+        0.51,
+        0.45
+      ],
+      "length_px": 333.64,
+      "width_px": 207.92,
+      "length_px_per_mm": 3.8976,
+      "width_px_per_mm": 3.8503,
+      "image_aspect_ratio": 1.60467,
+      "aspect_excess_percent": 1.229,
+      "card_center_xy_px": [
+        657.97,
+        678.3
+      ],
+      "top_long_edge_angle_deg": 12.17,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            511.6,
+            538.52
+          ],
+          [
+            849.54,
+            611.23
+          ],
+          [
+            801.35,
+            818.54
+          ],
+          [
+            467.27,
+            747.15
+          ]
+        ],
+        "card_edges_px": [
+          345.67,
+          212.84,
+          341.63,
+          213.29
+        ],
+        "edge_median_fit_residual_px": [
+          0.28,
+          0.26,
+          0.21,
+          0.29
+        ],
+        "length_px": 343.65,
+        "width_px": 213.06,
+        "length_px_per_mm": 4.0146,
+        "width_px_per_mm": 3.9456,
+        "image_aspect_ratio": 1.61292,
+        "aspect_excess_percent": 1.749,
+        "card_center_xy_px": [
+          657.44,
+          678.86
+        ],
+        "top_long_edge_angle_deg": 12.14
+      },
+      "support_top_edge_xy_px": [
+        [
+          275,
+          208
+        ],
+        [
+          310,
+          208
+        ],
+        [
+          410,
+          210
+        ],
+        [
+          535,
+          212
+        ],
+        [
+          680,
+          214
+        ],
+        [
+          800,
+          215
+        ],
+        [
+          940,
+          218
+        ],
+        [
+          1000,
+          219
+        ],
+        [
+          1050,
+          220
+        ],
+        [
+          1080,
+          221
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          257,
+          225
+        ],
+        [
+          257,
+          350
+        ],
+        [
+          256,
+          525
+        ],
+        [
+          255,
+          675
+        ],
+        [
+          254,
+          850
+        ],
+        [
+          253,
+          980
+        ],
+        [
+          253,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1103,
+          225
+        ],
+        [
+          1100,
+          350
+        ],
+        [
+          1096,
+          525
+        ],
+        [
+          1093,
+          675
+        ],
+        [
+          1089,
+          850
+        ],
+        [
+          1087,
+          980
+        ],
+        [
+          1086,
+          1005
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          273,
+          974
+        ],
+        [
+          300,
+          975
+        ],
+        [
+          340,
+          976
+        ],
+        [
+          390,
+          977
+        ],
+        [
+          450,
+          979
+        ],
+        [
+          525,
+          980
+        ],
+        [
+          585,
+          982
+        ],
+        [
+          680,
+          983
+        ],
+        [
+          760,
+          985
+        ],
+        [
+          855,
+          986
+        ],
+        [
+          950,
+          987
+        ]
+      ],
+      "roi_xyxy_px": [
+        305,
+        270,
+        1025,
+        925
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 162.3,
+        "top": 268.5,
+        "right": 175.5,
+        "bottom": 106.5
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_12_verified.png"
+    },
+    {
+      "step": 13,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_13_capture.png",
+      "card_corners_xy_px": [
+        [
+          516.33,
+          537.7
+        ],
+        [
+          835.78,
+          604.63
+        ],
+        [
+          789.66,
+          800.27
+        ],
+        [
+          473.97,
+          736.23
+        ]
+      ],
+      "card_edges_px": [
+        326.38,
+        201.0,
+        322.12,
+        202.99
+      ],
+      "edge_median_fit_residual_px": [
+        0.84,
+        0.35,
+        0.63,
+        0.05
+      ],
+      "length_px": 324.25,
+      "width_px": 202.0,
+      "length_px_per_mm": 3.788,
+      "width_px_per_mm": 3.7407,
+      "image_aspect_ratio": 1.60523,
+      "aspect_excess_percent": 1.265,
+      "card_center_xy_px": [
+        653.93,
+        669.71
+      ],
+      "top_long_edge_angle_deg": 11.83,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            511.28,
+            533.65
+          ],
+          [
+            839.41,
+            605.47
+          ],
+          [
+            793.16,
+            806.06
+          ],
+          [
+            468.4,
+            736.69
+          ]
+        ],
+        "card_edges_px": [
+          335.89,
+          205.85,
+          332.09,
+          207.51
+        ],
+        "edge_median_fit_residual_px": [
+          0.27,
+          0.29,
+          0.23,
+          0.21
+        ],
+        "length_px": 333.99,
+        "width_px": 206.68,
+        "length_px_per_mm": 3.9018,
+        "width_px_per_mm": 3.8275,
+        "image_aspect_ratio": 1.61596,
+        "aspect_excess_percent": 1.941,
+        "card_center_xy_px": [
+          653.06,
+          670.47
+        ],
+        "top_long_edge_angle_deg": 12.35
+      },
+      "support_top_edge_xy_px": [
+        [
+          290,
+          214
+        ],
+        [
+          320,
+          214
+        ],
+        [
+          420,
+          215
+        ],
+        [
+          540,
+          217
+        ],
+        [
+          680,
+          220
+        ],
+        [
+          790,
+          220
+        ],
+        [
+          920,
+          223
+        ],
+        [
+          990,
+          224
+        ],
+        [
+          1035,
+          225
+        ],
+        [
+          1065,
+          226
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          269,
+          225
+        ],
+        [
+          269,
+          350
+        ],
+        [
+          268,
+          525
+        ],
+        [
+          268,
+          675
+        ],
+        [
+          267,
+          850
+        ],
+        [
+          266,
+          980
+        ],
+        [
+          265,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1089,
+          225
+        ],
+        [
+          1086,
+          350
+        ],
+        [
+          1082,
+          525
+        ],
+        [
+          1079,
+          675
+        ],
+        [
+          1075,
+          850
+        ],
+        [
+          1073,
+          980
+        ],
+        [
+          1072,
+          1005
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          285,
+          957
+        ],
+        [
+          310,
+          958
+        ],
+        [
+          350,
+          959
+        ],
+        [
+          395,
+          961
+        ],
+        [
+          455,
+          962
+        ],
+        [
+          530,
+          963
+        ],
+        [
+          585,
+          965
+        ],
+        [
+          680,
+          967
+        ],
+        [
+          760,
+          967
+        ],
+        [
+          850,
+          968
+        ],
+        [
+          940,
+          969
+        ]
+      ],
+      "roi_xyxy_px": [
+        315,
+        275,
+        1010,
+        910
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 153.4,
+        "top": 258.6,
+        "right": 170.6,
+        "bottom": 103.9
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_13_verified.png"
+    },
+    {
+      "step": 14,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_14_capture.png",
+      "card_corners_xy_px": [
+        [
+          518.07,
+          535.9
+        ],
+        [
+          828.68,
+          604.69
+        ],
+        [
+          783.04,
+          794.32
+        ],
+        [
+          477.72,
+          729.02
+        ]
+      ],
+      "card_edges_px": [
+        318.13,
+        195.04,
+        312.23,
+        197.29
+      ],
+      "edge_median_fit_residual_px": [
+        1.02,
+        0.25,
+        0.29,
+        0.38
+      ],
+      "length_px": 315.18,
+      "width_px": 196.17,
+      "length_px_per_mm": 3.682,
+      "width_px_per_mm": 3.6327,
+      "image_aspect_ratio": 1.60671,
+      "aspect_excess_percent": 1.358,
+      "card_center_xy_px": [
+        651.88,
+        665.99
+      ],
+      "top_long_edge_angle_deg": 12.49,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            514.11,
+            532.94
+          ],
+          [
+            832.46,
+            604.09
+          ],
+          [
+            788.2,
+            799.19
+          ],
+          [
+            471.83,
+            730.4
+          ]
+        ],
+        "card_edges_px": [
+          326.21,
+          200.05,
+          323.77,
+          201.94
+        ],
+        "edge_median_fit_residual_px": [
+          0.3,
+          0.22,
+          0.18,
+          0.13
+        ],
+        "length_px": 324.99,
+        "width_px": 201.0,
+        "length_px_per_mm": 3.7966,
+        "width_px_per_mm": 3.7221,
+        "image_aspect_ratio": 1.61689,
+        "aspect_excess_percent": 2.0,
+        "card_center_xy_px": [
+          651.65,
+          666.65
+        ],
+        "top_long_edge_angle_deg": 12.6
+      },
+      "support_top_edge_xy_px": [
+        [
+          301,
+          220
+        ],
+        [
+          345,
+          221
+        ],
+        [
+          430,
+          222
+        ],
+        [
+          540,
+          224
+        ],
+        [
+          680,
+          226
+        ],
+        [
+          790,
+          227
+        ],
+        [
+          910,
+          229
+        ],
+        [
+          980,
+          230
+        ],
+        [
+          1020,
+          231
+        ],
+        [
+          1055,
+          232
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          281,
+          225
+        ],
+        [
+          281,
+          350
+        ],
+        [
+          280,
+          525
+        ],
+        [
+          280,
+          675
+        ],
+        [
+          279,
+          850
+        ],
+        [
+          278,
+          980
+        ],
+        [
+          280,
+          1005
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1076,
+          225
+        ],
+        [
+          1073,
+          350
+        ],
+        [
+          1069,
+          525
+        ],
+        [
+          1066,
+          675
+        ],
+        [
+          1063,
+          850
+        ],
+        [
+          1061,
+          980
+        ],
+        [
+          1061,
+          1005
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          325,
+          944
+        ],
+        [
+          365,
+          945
+        ],
+        [
+          410,
+          947
+        ],
+        [
+          460,
+          948
+        ],
+        [
+          530,
+          949
+        ],
+        [
+          580,
+          950
+        ],
+        [
+          670,
+          952
+        ],
+        [
+          750,
+          952
+        ],
+        [
+          840,
+          953
+        ],
+        [
+          920,
+          954
+        ]
+      ],
+      "roi_xyxy_px": [
+        330,
+        280,
+        1000,
+        895
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 141.8,
+        "top": 252.9,
+        "right": 167.5,
+        "bottom": 95.8
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_14_verified.png"
+    },
+    {
+      "step": 15,
+      "height_mm": null,
+      "image_size_px": [
+        1280,
+        1024
+      ],
+      "exposure_us": 1900,
+      "image": "step_15_capture.png",
+      "card_corners_xy_px": [
+        [
+          516.38,
+          533.05
+        ],
+        [
+          817.76,
+          599.45
+        ],
+        [
+          774.28,
+          785.22
+        ],
+        [
+          476.23,
+          721.57
+        ]
+      ],
+      "card_edges_px": [
+        308.61,
+        190.78,
+        304.77,
+        192.75
+      ],
+      "edge_median_fit_residual_px": [
+        0.42,
+        0.33,
+        0.42,
+        0.15
+      ],
+      "length_px": 306.69,
+      "width_px": 191.77,
+      "length_px_per_mm": 3.5828,
+      "width_px_per_mm": 3.5513,
+      "image_aspect_ratio": 1.59927,
+      "aspect_excess_percent": 0.888,
+      "card_center_xy_px": [
+        646.16,
+        659.82
+      ],
+      "top_long_edge_angle_deg": 12.43,
+      "brightness_crosscheck": {
+        "card_corners_xy_px": [
+          [
+            511.84,
+            530.45
+          ],
+          [
+            821.97,
+            599.74
+          ],
+          [
+            777.9,
+            789.53
+          ],
+          [
+            470.64,
+            722.26
+          ]
+        ],
+        "card_edges_px": [
+          317.77,
+          194.84,
+          314.54,
+          196.18
+        ],
+        "edge_median_fit_residual_px": [
+          0.24,
+          0.25,
+          0.16,
+          0.26
+        ],
+        "length_px": 316.16,
+        "width_px": 195.51,
+        "length_px_per_mm": 3.6934,
+        "width_px_per_mm": 3.6205,
+        "image_aspect_ratio": 1.61712,
+        "aspect_excess_percent": 2.015,
+        "card_center_xy_px": [
+          645.59,
+          660.5
+        ],
+        "top_long_edge_angle_deg": 12.59
+      },
+      "support_top_edge_xy_px": [
+        [
+          307,
+          226
+        ],
+        [
+          350,
+          226
+        ],
+        [
+          435,
+          228
+        ],
+        [
+          540,
+          230
+        ],
+        [
+          674,
+          232
+        ],
+        [
+          785,
+          232
+        ],
+        [
+          900,
+          234
+        ],
+        [
+          962,
+          235
+        ],
+        [
+          1005,
+          236
+        ],
+        [
+          1038,
+          237
+        ]
+      ],
+      "support_left_edge_xy_px": [
+        [
+          286,
+          262
+        ],
+        [
+          286,
+          371
+        ],
+        [
+          286,
+          480
+        ],
+        [
+          286,
+          589
+        ],
+        [
+          286,
+          698
+        ],
+        [
+          285,
+          807
+        ],
+        [
+          285,
+          916
+        ]
+      ],
+      "support_right_edge_xy_px": [
+        [
+          1056,
+          262
+        ],
+        [
+          1054,
+          371
+        ],
+        [
+          1052,
+          480
+        ],
+        [
+          1049,
+          589
+        ],
+        [
+          1048,
+          698
+        ],
+        [
+          1046,
+          807
+        ],
+        [
+          1044,
+          916
+        ]
+      ],
+      "support_bottom_edge_xy_px": [
+        [
+          340,
+          930
+        ],
+        [
+          380,
+          932
+        ],
+        [
+          425,
+          933
+        ],
+        [
+          480,
+          934
+        ],
+        [
+          535,
+          935
+        ],
+        [
+          580,
+          936
+        ],
+        [
+          656,
+          937
+        ],
+        [
+          738,
+          937
+        ],
+        [
+          823,
+          938
+        ],
+        [
+          900,
+          939
+        ]
+      ],
+      "roi_xyxy_px": [
+        335,
+        285,
+        980,
+        885
+      ],
+      "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+      "card_clearance_to_roi_px": {
+        "left": 135.6,
+        "top": 245.5,
+        "right": 158.0,
+        "bottom": 95.5
+      },
+      "card_fully_inside_roi": true,
+      "preview": "step_15_verified.png",
+      "distance_observation": {
+        "approximate_lens_to_detection_plane_mm": 350,
+        "approximate_camera_body_length_mm": 70,
+        "source": "User estimate.",
+        "lens_datum": "Exact starting surface was not established. For repeatable working-distance measurements use the mechanical front face of the lens and the detection plane."
+      }
+    }
+  ],
+  "measurement_status": "Per-step local image measurements. A single scale for the entire ROI is unvalidated.",
+  "primary_edge_method": "Robust line fit along the midpoint of the blue-versus-red/green contrast transition, excluding rounded corners. Opposite edges averaged.",
+  "brightness_crosscheck_method": "Robust line fit to the outer luminance gradient. Its position can include halo and shadow. Opposite edges averaged.",
+  "preliminary_capture_review": {
+    "image": "step_01_initial.png",
+    "card_corners_xy_px": [
+      [
+        365.43,
+        620.9
+      ],
+      [
+        801.88,
+        428.65
+      ],
+      [
+        918.46,
+        699.55
+      ],
+      [
+        488.14,
+        891.36
+      ]
+    ],
+    "card_edges_px": [
+      476.91,
+      294.92,
+      471.13,
+      297.0
+    ],
+    "edge_median_fit_residual_px": [
+      0.24,
+      0.23,
+      0.47,
+      0.32
+    ],
+    "length_px": 474.02,
+    "width_px": 295.96,
+    "length_px_per_mm": 5.5376,
+    "width_px_per_mm": 5.4807,
+    "image_aspect_ratio": 1.60164,
+    "aspect_excess_percent": 1.038,
+    "card_center_xy_px": [
+      643.48,
+      660.12
+    ],
+    "top_long_edge_angle_deg": -23.77,
+    "brightness_crosscheck": {
+      "card_corners_xy_px": [
+        [
+          358.33,
+          620.31
+        ],
+        [
+          805.45,
+          423.5
+        ],
+        [
+          926.31,
+          702.58
+        ],
+        [
+          483.5,
+          895.61
+        ]
+      ],
+      "card_edges_px": [
+        488.52,
+        304.13,
+        483.06,
+        302.41
+      ],
+      "edge_median_fit_residual_px": [
+        0.18,
+        0.2,
+        0.25,
+        0.31
+      ],
+      "length_px": 485.79,
+      "width_px": 303.27,
+      "length_px_per_mm": 5.6751,
+      "width_px_per_mm": 5.6161,
+      "image_aspect_ratio": 1.60183,
+      "aspect_excess_percent": 1.05,
+      "card_center_xy_px": [
+        643.4,
+        660.5
+      ],
+      "top_long_edge_angle_deg": -23.76
+    }
+  },
+  "review_2026_12_10": {
+    "steps_checked": 15,
+    "checks": [
+      "Image size and linked files",
+      "Recomputed side lengths and scales",
+      "ROI containment and support clearance",
+      "Visual review of calibrated outlines"
+    ],
+    "all_cards_inside_roi": true,
+    "min_card_clearance_to_roi_px": 29.4,
+    "minimum_step": 1,
+    "normalized_color_crosscheck_max_abs_dimension_delta_px": {
+      "length": 1.4,
+      "width": 1.44
+    },
+    "review_preview": "review_steps_01_to_15.png",
+    "configuration": "Original 15-step series before leveling and refocusing."
+  },
+  "open_issues": {
+    "manual_focus_check": {
+      "recorded_on": "2026-12-10",
+      "status": "open",
+      "requirement": "工业相机镜头需要手动对焦。最终实时检测界面应提供对焦检查，让操作者调整对焦环并确认对焦是否完成。",
+      "existing_tool": "tools/focus.py",
+      "live_entrypoint": "tools/live.py",
+      "verification": [
+        "在实际检测面放置有稳定纹理的参照物，固定灯光、曝光和增益，在当前工作档位测量原始分辨率的清晰度。",
+        "实时显示当前清晰度、参考峰值和检查状态。以实拍的清晰及失焦样本验证通过条件，纹理不足时提示无法判断。",
+        "开机、换档或调节镜头后可以重新检查，并核对最终对焦状态下该档的像素比例。"
+      ]
+    },
+    "position_calibrated_screw_width_verification": {
+      "recorded_on": "2026-12-10",
+      "status": "open",
+      "requirement": "M4×10 与 M5×10 必须用螺纹杆宽复核。以采集时的物理高度格选定标定参数，并把原图轮廓点按其在画面中的位置换算到检测面毫米坐标。",
+      "observed_failure": "试采 s904_v1_L1.png 中，旧 YOLO 把已知 M5×10 粗螺钉判为 M4×10 细螺钉（类别 3，分数 0.781）。",
+      "implementation_scope": [
+        "先用多姿态棋盘图估计内参和镜头畸变，再以已知毫米坐标的平面靶标为每个实际使用的高度格拟合单应映射。",
+        "在校正后的毫米平面上拟合螺钉轴线，从头下肩线到杆尖测轴向长度，在螺纹中段沿垂直于轴线取多处宽度。",
+        "在中心与四角用卡尺实测的独立样品验证误差。记录样品编号、实测值、档位、位置和朝向。轮廓或量值不足以区分类别时提示复核。"
+      ],
+      "existing_code": [
+        "src/metric_calibration.py",
+        "src/part_measurement.py",
+        "tools/score_measurements.py"
+      ],
+      "development_evidence": "data/raw/stage2_redo_pilot_h0/qc/s903_s904_diameter_probe.json"
+    }
+  },
+  "recheck_history": [
+    {
+      "date": "2026-12-10",
+      "reason": "台架调平并完成手动对焦后复拍。",
+      "previous": {
+        "step": 3,
+        "height_mm": null,
+        "image_size_px": [
+          1280,
+          1024
+        ],
+        "exposure_us": 1900,
+        "image": "step_03_capture.png",
+        "card_corners_xy_px": [
+          [
+            469.09,
+            572.11
+          ],
+          [
+            916.87,
+            665.96
+          ],
+          [
+            854.21,
+            936.8
+          ],
+          [
+            412.97,
+            850.1
+          ]
+        ],
+        "card_edges_px": [
+          457.5,
+          277.99,
+          449.67,
+          283.6
+        ],
+        "edge_median_fit_residual_px": [
+          0.42,
+          0.24,
+          0.32,
+          0.28
+        ],
+        "length_px": 453.59,
+        "width_px": 280.8,
+        "length_px_per_mm": 5.2989,
+        "width_px_per_mm": 5.2,
+        "image_aspect_ratio": 1.61535,
+        "aspect_excess_percent": 1.903,
+        "card_center_xy_px": [
+          663.29,
+          756.24
+        ],
+        "top_long_edge_angle_deg": 11.84,
+        "brightness_crosscheck": {
+          "card_corners_xy_px": [
+            [
+              464.57,
+              567.92
+            ],
+            [
+              922.31,
+              665.25
+            ],
+            [
+              858.03,
+              943.61
+            ],
+            [
+              406.86,
+              849.87
+            ]
+          ],
+          "card_edges_px": [
+            467.98,
+            285.69,
+            460.81,
+            287.79
+          ],
+          "edge_median_fit_residual_px": [
+            0.14,
+            0.2,
+            0.19,
+            0.21
+          ],
+          "length_px": 464.39,
+          "width_px": 286.74,
+          "length_px_per_mm": 5.4251,
+          "width_px_per_mm": 5.31,
+          "image_aspect_ratio": 1.61956,
+          "aspect_excess_percent": 2.168,
+          "card_center_xy_px": [
+            662.94,
+            756.66
+          ],
+          "top_long_edge_angle_deg": 12.0
+        },
+        "support_top_edge_xy_px": [
+          [
+            105,
+            111
+          ],
+          [
+            200,
+            111
+          ],
+          [
+            400,
+            114
+          ],
+          [
+            600,
+            117
+          ],
+          [
+            800,
+            120
+          ],
+          [
+            1000,
+            124
+          ],
+          [
+            1150,
+            127
+          ],
+          [
+            1240,
+            129
+          ]
+        ],
+        "support_left_edge_xy_px": [
+          [
+            87,
+            185
+          ],
+          [
+            86,
+            350
+          ],
+          [
+            86,
+            525
+          ],
+          [
+            86,
+            675
+          ],
+          [
+            86,
+            850
+          ],
+          [
+            86,
+            980
+          ],
+          [
+            86,
+            1005
+          ]
+        ],
+        "support_right_edge_xy_px": [
+          [
+            1276,
+            525
+          ],
+          [
+            1271,
+            675
+          ],
+          [
+            1267,
+            850
+          ],
+          [
+            1263,
+            980
+          ],
+          [
+            1262,
+            1005
+          ]
+        ],
+        "roi_xyxy_px": [
+          135,
+          175,
+          1200,
+          1000
+        ],
+        "roi_status": "Provisional rectangle inside visible support edges and image margins.",
+        "preview": "step_03_verified.png",
+        "card_clearance_to_roi_px": {
+          "left": 271.9,
+          "top": 392.9,
+          "right": 277.7,
+          "bottom": 56.4
+        },
+        "card_fully_inside_roi": true
+      }
+    }
+  ],
+  "active_configuration": {
+    "description": "Leveled rig after manual focus adjustment.",
+    "rechecked_steps": [
+      3
+    ],
+    "other_steps": "Original configuration."
+  },
+  "standard_part_caliper_reference": {
+    "recorded_on": "2026-12-10",
+    "source": "User-reported caliper readings. Pilot associations follow the preceding shooting sequence.",
+    "unit": "mm",
+    "specimens": [
+      {
+        "part_id": "M4x25-01",
+        "class_id": 1,
+        "label": "M4×25",
+        "dimensions_mm": {
+          "shank_diameter": 3.8,
+          "overall_length": 27.6,
+          "shank_length": 25.0,
+          "head_width": 7.9
+        },
+        "pilot_images": [
+          "s902_v1_L1.png",
+          "s902_v2_L1.png"
+        ]
+      },
+      {
+        "part_id": "M5x10-01",
+        "class_id": 2,
+        "label": "M5×10",
+        "dimensions_mm": {
+          "shank_diameter": 4.7,
+          "overall_length": 11.0,
+          "shank_length": 10.0,
+          "head_width": 9.3
+        },
+        "pilot_images": [
+          "s904_v1_L1.png"
+        ]
+      },
+      {
+        "part_id": "M4x10-01",
+        "class_id": 3,
+        "label": "M4×10",
+        "dimensions_mm": {
+          "shank_diameter": 3.8,
+          "overall_length": 10.9,
+          "shank_length": 10.0,
+          "head_width": 7.9
+        },
+        "pilot_images": [
+          "s903_v1_L1.png"
+        ]
+      },
+      {
+        "part_id": "M4-nut-01",
+        "class_id": 4,
+        "label": "M4 六角螺母",
+        "dimensions_mm": {
+          "across_flats": 6.9,
+          "thickness": 4.8
+        }
+      },
+      {
+        "part_id": "M5-washer-01",
+        "class_id": 5,
+        "label": "M5 平垫圈",
+        "dimensions_mm": {
+          "outer_diameter": 9.8,
+          "inner_diameter": 5.0
+        }
+      }
+    ]
+  },
+  "previous_rig_calibration_review": {
+    "recorded_on": "2026-12-10",
+    "method": "Single ArUco marker and four-point image-to-plane homography per photograph.",
+    "checks": [
+      {
+        "file": "calib/H1_L1.json",
+        "aruco_id": 23,
+        "reported_marker_mm": 97.05,
+        "recomputed_px_per_mm": 6.246506,
+        "verified_against_saved_image": true
+      },
+      {
+        "file": "calib/H1_L1_v2.json",
+        "aruco_id": 23,
+        "reported_marker_mm": 97.05,
+        "recomputed_px_per_mm": 6.272698,
+        "verified_against_saved_image": true
+      }
+    ],
+    "reported_height_available": false,
+    "camera_intrinsics_or_distortion_in_artifacts": false,
+    "independent_center_corner_metric_validation_in_artifacts": false
+  },
+  "step_03_planar_board_trial": {
+    "status": "board_verified",
+    "mapping": "step_03_aruco_plane_reprint.json",
+    "printed_dimension_source": "User confirmed the reprinted board dimensions were correct; used 140 x 100 mm reference spans.",
+    "fit_rms_mm": 0.107,
+    "max_heldout_marker_corner_error_mm": 0.331,
+    "max_heldout_marker_side_error_mm": 0.258,
+    "guided_shank_width_comparison": [
+      {
+        "part_id": "M4x10-01",
+        "width_range_mm": [
+          3.385,
+          3.619
+        ],
+        "caliper_mm": 3.8,
+        "median_bias_mm": -0.322
+      },
+      {
+        "part_id": "M5x10-01",
+        "width_range_mm": [
+          4.857,
+          5.047
+        ],
+        "caliper_mm": 4.7,
+        "median_bias_mm": 0.299
+      }
+    ],
+    "previous_trial": {
+      "status": "provisional_geometry",
+      "mapping": "step_03_aruco_plane_from_print_spans.json",
+      "fit_rms_mm": 0.105,
+      "max_heldout_marker_side_error_mm": 0.279,
+      "guided_shank_width_comparison": [
+        {
+          "part_id": "M4x10-01",
+          "width_range_mm": [
+            3.39,
+            3.624
+          ],
+          "caliper_mm": 3.8,
+          "median_bias_mm": -0.317
+        },
+        {
+          "part_id": "M5x10-01",
+          "width_range_mm": [
+            4.849,
+            5.039
+          ],
+          "caliper_mm": 4.7,
+          "median_bias_mm": 0.292
+        }
+      ],
+      "scope": "Current geometry permits Stage 2 image collection. Confirm printed dimensions and validate automatic measurements against caliper references across the supported field before accepting a metric classification rule."
+    },
+    "scope": "Current Step 3 plane mapping for the reprinted board, verified at five held-out markers. Acceptance of automatic part measurement across the field is pending caliper-based verification."
+  }
+}
